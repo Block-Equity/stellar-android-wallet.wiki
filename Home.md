@@ -2,7 +2,6 @@ Welcome to the stellar-android-wallet wiki!
 
 # Architecture
 
-### Classes and what they do
 ## LocalStore
 LocalStore is your one and only interface with the sharedPreferences on the device, accessed through `WalletApplication` instance. From here you have access to:
 * `encryptedPhrase` The RSA encrypted mnemonic. If `isPassphraseUsed` is true, then the passphrase is appended to this mnemonic with a space seperating it.
